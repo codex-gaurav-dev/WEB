@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | PixelPrompt Studio</title>
+<meta name="description" content="Contact PixelPrompt Studio for a free consultation and quote.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="index.html" class="brand"><span class="brand-mark">PP</span> PixelPrompt <b>Studio</b></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul>
+      <a class="btn btn-sm" href="contact.html">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="container"><h1>Contact Us</h1><p>Tell us about your project. We reply within 24 hours.</p></div></section>
+<section class="section"><div class="container contact-grid">
+  <div class="info">
+    <h2>Get in touch</h2>
+    <ul class="info-list">
+      <li><b>Email</b><a href="mailto:gaurax.3@gmail.com">gaurax.3@gmail.com</a></li>
+      <li><b>Phone</b><a href="tel:+918219636135">+91 8219636135</a></li>
+      <li><b>Location</b>Sarita Vihar, Delhi</li>
+      <li><b>LinkedIn</b><a href="https://linkedin.com/in/gauravthakur" target="_blank" rel="noopener">linkedin.com/in/gauravthakur</a></li>
+      <li><b>Hours</b>Mon to Sat, 10:00 AM to 7:00 PM IST</li>
+    </ul>
+  </div>
+
+  <form id="contact-form" class="form card" novalidate>
+    <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2"><small class="err" aria-live="polite"></small></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="err" aria-live="polite"></small></div>
+    <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9+\-\s]{7,15}"><small class="err" aria-live="polite"></small></div>
+    <div class="field"><label for="service">Service needed</label>
+      <select id="service" name="service" required>
+        <option value="">Select a service</option>
+        <option value="web">Website Development</option>
+        <option value="ai">AI Content Creation</option>
+        <option value="design">Branding &amp; Graphic Design</option>
+        <option value="social">Social Media Strategy</option>
+        <option value="seo">SEO Basics</option>
+        <option value="other">Something else</option>
+      </select><small class="err" aria-live="polite"></small></div>
+    <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" maxlength="600"></textarea>
+      <div class="meta"><small class="err" aria-live="polite"></small><small class="count"><span id="char">0</span>/600</small></div></div>
+    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit" id="submit-btn">Send message</button>
+    <div id="form-status" class="status" role="status" aria-live="polite" hidden></div>
+  </form>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="brand light"><span class="brand-mark">PP</span> PixelPrompt <b>Studio</b></a>
+      <p>AI-powered websites, content and branding for small businesses and student startups.</p>
+    </div>
+    <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="mailto:gaurax.3@gmail.com">gaurax.3@gmail.com</a></li><li><a href="tel:+918219636135">+91 8219636135</a></li><li>Sarita Vihar, Delhi</li></ul></div>
+  </div>
+  <div class="container footer-bottom"><p>&copy; 2026 PixelPrompt Studio. Demo business created for a web development internship project.</p></div>
+</footer>
+<button class="to-top" aria-label="Back to top" hidden>&uarr;</button>
+</body>
+</html>
