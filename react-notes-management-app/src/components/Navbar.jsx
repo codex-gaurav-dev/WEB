@@ -1,0 +1,2 @@
+import {NavLink} from "react-router-dom";
+export default function Navbar({theme,toggle}){return <header className="topbar"><NavLink className="brand" to="/"><span>✎</span> NoteNest</NavLink><nav><NavLink to="/" end>My Notes</NavLink><NavLink to="/about">About</NavLink></nav><button className="theme" onClick={toggle}>{theme==="light"?"☾ Dark mode":"☀ Light mode"}</button></header>}

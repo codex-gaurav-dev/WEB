@@ -1,0 +1,8 @@
+import {useEffect,useState} from "react";
+const blank={title:"",content:"",category:"Personal"};
+export default function NoteForm({open,note,onClose,onSave}){const [form,setForm]=useState(blank);
+ useEffect(()=>{if(open)setForm(note?{title:note.title,content:note.content,category:note.category}:blank)},[open,note]);
+ if(!open)return null;
+ function submit(e){e.preventDefault();if(!form.title.trim()||!form.content.trim())return;onSave({...form,title:form.title.trim(),content:form.content.trim()});onClose()}
+ return <div className="overlay" onMouseDown={e=>{if(e.target===e.currentTarget)onClose()}}><section className="modal"><div className="modal-head"><div><small>NOTE DETAILS</small><h2>{note?"Edit note":"Create a note"}</h2></div><button onClick={onClose}>×</button></div><form onSubmit={submit}><label>Title<input autoFocus maxLength="80" value={form.title} onChange={e=>setForm({...form,title:e.target.value})} placeholder="Give your note a title..." required/></label><label>Category<select value={form.category} onChange={e=>setForm({...form,category:e.target.value})}><option>Personal</option><option>Work</option><option>Study</option><option>Ideas</option></select></label><label>Note<textarea rows="7" maxLength="3000" value={form.content} onChange={e=>setForm({...form,content:e.target.value})} placeholder="Write your thoughts here..." required/></label><div className="actions"><button type="button" className="quiet" onClick={onClose}>Cancel</button><button className="primary">{note?"Save changes":"Save note"}</button></div></form></section></div>
+}
